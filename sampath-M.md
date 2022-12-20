@@ -1,1 +1,1 @@
-Tester
+Software Engineer QA- from Hiyyak technology solution pvt ltd 
